@@ -1,0 +1,16 @@
+ <script src="../Assets/JQ/jQuery.js"></script>
+<script>
+  function getPlace(did) {
+    $.ajax({
+      url: "../Assets/AjaxPages/AjaxPlace.php?did=" + did,
+      success: function (result) {
+
+        $("#sel_place").html(result);
+      }
+    });
+  }
+
+</script>
+
+
+<img src="Desert.jpg" width="150" height="150">
